@@ -2,11 +2,12 @@
 
 <br/>
 
-### 임대일 
+### 임대일 지식공유자
 - [SOP & CORS](https://github.com/Final-Project-Team6/BE_Project/wiki/SOP-&-CORS)
-
-### 나승정
 - 
 
-### 이규석
+### 나승정 지식공유자
+- 
+
+### 이규석 지식공유자
 - 
