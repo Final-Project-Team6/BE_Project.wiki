@@ -1,1 +1,12 @@
-Welcome to the BE_Project wiki!
+# 반포자이 🏢 6조 BE 지식 WiKi 에 오신 것을 환영합니다🎉
+
+<br/>
+
+### 임대일 
+- [SOP & CORS](https://github.com/Final-Project-Team6/BE_Project/wiki/SOP-&-CORS)
+
+### 나승정
+- 
+
+### 이규석
+- 
