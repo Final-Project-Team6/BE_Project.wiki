@@ -4,7 +4,7 @@
 
 ### 임대일 지식공유자
 - [SOP & CORS](https://github.com/Final-Project-Team6/BE_Project/wiki/SOP-&-CORS)
-- 
+- [CSRF](https://github.com/Final-Project-Team6/BE_Project/wiki/CSRF)
 
 ### 나승정 지식공유자
 - 
