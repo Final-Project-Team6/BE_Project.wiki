@@ -204,5 +204,7 @@ public boolean isValid(CharSequence charSequence, ConstraintValidatorContext con
 
 또, 필드의 요구사항이 길이 10이라고 주어져도, 이모지가 포함될 수 있는 필드라면 조합이모지 같이 길이가 1을 넘는 경우도 있으므로, db에서도 길이 10보다 더 길게 설정해야 할 것이다. 그럼 `@Column` 으로 길이 체크를 할 때도 더 길게 설정해야 할 것이다. `VARCHAR`는 가변 길이 문자열이므로 선언한 길이대로 공간을 차지하고 있는게 아니기 때문에, 다양한 상황을 고려해도 괜찮을 것 같다. `@Column`은 넉넉하게 설정해두고, 커스텀 어노테이션으로 이모지 길이도 grapheme cluster대로 측정하는 Bean Validatior를 정의해서 사용하는 것도 방법이 될 수 있을 것이다.
 
+- 주로 데이터베이스 관련 제약은 엔티티에, 비즈니스 로직이나 API 요청/응답과 관련된 제약은 DTO에 작성하는 것이 일반적인 방식이다.
+
 - [Grapheme Cluster?](https://melonturtle.netlify.app/java-count-emoji)
 결론은 `@Size`를 엔티티의 프로퍼티에 사용한다면 이 점을 주의하자!
